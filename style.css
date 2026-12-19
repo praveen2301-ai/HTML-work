@@ -1,0 +1,21 @@
+body header{
+background-color: red;
+}
+#black{
+    background-color: black;
+}
+nav a{
+ background-color: chartreuse;
+}
+#faculty {
+    background-color: rgb(202, 120, 39); font-weight: 400;
+}
+.card{
+    background-color: blue; font-style: oblique;
+}
+#Annoucement {
+    background-color: coral;
+}
+#link{
+    background-color: rgb(188, 223, 45);
+}

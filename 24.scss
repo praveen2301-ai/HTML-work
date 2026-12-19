@@ -1,0 +1,11 @@
+$fontsize:20px;
+$color:blue;
+$secondarycolor:aqua;
+div{
+    font-size: $fontsize;
+    background-color: $color;
+    color: $white;
+}
+footer{
+    background-color: $secondarycolor;
+}

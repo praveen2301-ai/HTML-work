@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+    .container{
+        display: grid;
+        grid-template-columns:1fr 3fr 1fr ;
+        grid-template-rows: 80px 200px 60px;
+        gap: 10px;
+        padding: 15px;
+    }
+    header{
+        background-color: red;
+        grid-column: 1/4;
+    }
+    nav{
+        background-color: rgb(21, 230, 17);
+       
+        
+    }
+    main{
+        background-color: bisque;
+    }
+    aside{
+        background-color: yellow;
+    }
+    footer{
+        background-color: rgb(87, 169, 226);
+        grid-column: 1/4;
+    }
+    header,nav,main,aside,footer{ 
+        padding: 20px; 
+        text-align: center;
+        font-size: x-large;
+    }
+    @media(max-width:700px){
+        .container{
+            background-color: green;
+            grid-template-columns: repeat(1fr 1fr 1fr);
+        }
+        main{
+            background-color: white;
+            grid-column: 1/4;
+        }
+        aside{
+            grid-column: 1/4;
+        }
+        nav{
+            grid-column: 1/4;
+        }
+    
+    }
+    </style>
+</head>
+<body>
+     
+
+    <div class="container">
+        <header>Header</header>
+       
+        <nav>
+            <a href="https://www.bing.com/">Bing</a><br><br>
+            <a href="https://www.google.com/">google</a><br><br>
+            <a href="#menu">Menu</a>
+        </nav>
+        <main>Main Content</main>
+        <aside>Aside</aside>
+        <footer>Footer</footer>
+    </div>
+</body>
+</html>

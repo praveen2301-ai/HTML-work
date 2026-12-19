@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+     <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+    <style>
+        .animate__swing{
+            background-color: red;
+            border-radius: 50%;
+            height: 200px;
+            width: 200px;
+            text-align: center;
+            font-size: larger;
+            border: 2px solid black;
+            animation-iteration-count: infinite;
+        }
+        .animate__fadeIn{
+            text-align: center;
+            font-style: initial;
+            animation-iteration-count: infinite;
+        }
+        .conatainer{
+            display: flex;
+           gap: 50px;
+           padding: 50px;
+           border: 2px solid red;
+        }
+        .animate__bounce{
+            height: 200px;
+            border-radius: 50%;
+            border: 5px solid red;
+            background-color: red;
+            animation-iteration-count: infinite;
+        }
+        h2{
+            text-align: center;
+            animation-iteration-count: 5;
+            animation-duration: 1.5s;
+        }
+        button{
+            height: 50px;
+            width: 150px;
+            display: block;
+            margin: 20px auto;
+            animation-iteration-count: 5;
+             
+        }
+        button:hover{
+            background-color: red;
+           
+        }
+
+           
+    </style>
+</head>
+<body>
+    <h1 class="animate__animated animate__fadeIn">Animation.CSS</h1>
+
+    <div class="conatainer">
+    
+    <div class="animate__animated animate__swing">ball</div><br><br><br>
+
+    <div class="box img">
+    <img  class="animate__animated animate__bounce" src="data:image/jpeg;base64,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">
+    </div> 
+
+    </div>
+
+    <h2 class=" animate__animated animate__backInLeft">WELCOME TO BUTTON</h2>
+     <button type="submit" class="animate__animated animate__zoomInDown">BUTTON</button>
+</body>
+</html>

@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+  body {
+    display: flex;
+    justify-content: center;
+    margin-top: 100px;
+  }
+
+  .swing {
+    width: 80px;
+    height: 150px;
+    border-left: 3px solid brown;   
+    border-right: 3px solid brown;  
+    border-bottom: 12px solid red;  
+    transform-origin: top center;
+    animation: move 1.5s ease infinite alternate;
+  }
+
+  @keyframes move {
+    from { transform: rotate(-30deg); }
+    to   { transform: rotate(30deg); }
+  }
+</style>
+</head>
+<body>
+  <div class="swing"></div>
+</body>
+</html>

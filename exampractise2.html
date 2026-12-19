@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Job Application</title>
+</head>
+<body>
+    <h1>Job Application</h1>
+    <form action="" method="post">
+    <label>Name :</label>
+    <input type="text" name="name" required><br><br>
+
+    <label>Email :</label>
+    <input type="email" name="email" required><br><br>
+
+    <label>Phone Number : </label>
+    <input type="tel" name="tele" required><br><br>
+
+    <label>Password : </label>
+    <input type="password" name="pass" required placeholder="atleast 8 characters"><br><br>
+
+    <label>Date of Birth :</label>
+    <input type="date" name="DOB" required><br><br>
+
+    <label>Expected Salary :</label>
+    <input type="number" name="salary" min="10000" max="90000" placeholder="Per Month" required><br><br>
+    
+    <label>Joining Date :</label>
+    <input type="date" name="date"><br><br>
+
+    <label>Gender </label>
+    <input type="radio" name="Gender">Male
+    <input type="radio" name="Gender">Female
+    <input type="radio" name="Gender">Other
+        <br><br>
+
+    <label>Skills</label>
+    <input type="checkbox" name="skill">HTML
+     <input type="checkbox" name="skill">CSS
+      <input type="checkbox" name="skill">Java
+      <br><br>
+
+      <label>Position</label>
+      <select>
+        <option>Web Developer</option>
+        <option>HR</option>
+        <option>Full stack Developer</option>
+        <option>Data Analyst</option>
+      </select><br><br>
+
+      <label>About You</label>
+      <textarea name="about" rows="5" cols="20" required></textarea><br><br>
+
+      <button type="submit">Submit</button>
+</form>
+</body>
+</html>

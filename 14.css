@@ -1,0 +1,21 @@
+input:hover{
+    background-color:floralwhite;
+}
+button:focus{
+    background-color: red;
+}
+.para1{
+    background-color: #ffff00;
+    color:black;
+}
+*{
+    background-color: blueviolet;
+}
+h1,p,div{
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: bolder;
+    color: white;
+}
+#head{
+    background-color: blue;
+}

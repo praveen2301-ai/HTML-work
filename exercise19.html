@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            height:1200px;
+        }
+        .static{
+            height: 80px;
+            width: 200px;
+            position: static;
+            background-color: aqua;
+        }
+        .relative{
+            height: 80px;
+            left: 30px;
+            width: 200px;
+            position: relative;
+            background-color: blue;
+        }
+        .parent{
+            position: relative; height: 80px;
+            border: 1px solid black;
+        }
+        .absolute{
+            top:5px;
+            left: 5px;
+            position: absolute;
+            background-color: brown;
+        }
+        .fixed{
+            position: fixed;
+            height: 40px;
+            width: 100px;
+            top: 200px;
+            left: 30px;
+            background-color: yellow;
+        }
+        .sticky{
+            height: 80px;
+            width: 200px;
+            position: sticky;
+           
+            background-color: bisque;
+        }
+        .block{
+            height: 80px;
+            display: block;
+            background-color: violet;
+            color: white;
+        }
+        .inline{
+            display: inline;
+            background-color: green;
+        }
+        .inlineblock{
+            height: 90px;
+            width:150px;
+            display:inline-block;
+            background-color: rgb(199, 232, 92);
+        }
+        .visible{
+            visibility: visible;
+        }
+        .hidden{
+            visibility: hidden;
+        }
+        .none{
+            font-size: x-large;
+            display: none;
+        }
+
+    </style>
+</head>
+<body>
+    <div class="static">Static</div>
+
+    <div class="relative">relative</div>
+
+    <div class="parent">
+    <div class="absolute">Absolute</div>
+    </div>
+
+    
+
+    <div class="sticky">Sticky</div><br>
+     
+    <span class="block">Block</span>
+
+    <div class="inline">Inline1</div>
+    <div class="inline">Inline2</div><br><br>
+
+    <div class="inlineblock">Inline block</div>
+    <div class="inlineblock">Inline block</div>
+
+    <div class="none">Display none</div>
+
+    <p class="visible">Visible text</p>
+    <p class="hidden">Hidden text</p>
+    text was hidden
+    
+    
+</body>
+</html>
